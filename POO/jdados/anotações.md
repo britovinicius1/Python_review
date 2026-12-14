@@ -71,10 +71,11 @@ Objetos abstratos:
 Variavel vs objeto:
 ->> juntar dados com funções no mesmo lugar
 
-objetos -> assim um objeto é uma vaíavel que além de guardar dados podem fazer coisas com esse objetos
+Descrição de objeto:
+objetos -> assim um objeto é uma vaíavel que além de guardar dados podem fazer coisas com esses dados
 objdtos -> variavéis evoluidas
 
-variaveis >>>> dicionarios >>> objetos
+variaveis >>>> listas, dicionarios >>> objetos
 
 
 qualquer coisa no python é um objeto
